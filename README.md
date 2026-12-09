@@ -69,3 +69,17 @@ The work includes:
 - creating separate histograms and normal distribution curves for Setosa, Versicolor and Virginica
 - calculating and comparing the mean and standard deviation for each species
 - comparing the distributions and discussing how well the normal distribution fits the complete dataset and the individual species
+
+---
+
+## Problem 2: Correlation Between Petal Length and Petal Width
+
+Problem 2 investigates the relationship between petal length and petal width for all 150 flowers in the Iris dataset and then examines each species separately: Setosa, Versicolor and Virginica.
+
+The work includes:
+- calculating the Pearson correlation coefficient for petal length and petal width across the complete dataset
+- creating a scatter plot with a trend line to visualise the relationship between the two measurements
+- calculating the Pearson correlation coefficient separately for Setosa, Versicolor and Virginica
+- creating separate scatter plots with trend lines for each species
+- summarising and comparing the correlation coefficients in a table
+- interpreting the strength and direction of the correlations and explaining how the relationship differs between the complete dataset and the individual species
