@@ -20,7 +20,7 @@ Each problem is completed in `problems.ipynb` and includes Python code, statisti
 
 The assessment uses the Iris dataset, first published by Ronald Fisher in 1936. It contains 150 flowers from three species (Setosa, Versicolor and Virginica), with 50 flowers per species. Each flower has four measurements in centimetres: sepal length, sepal width, petal length and petal width.
 
-The notebook loads the data from the [seaborn-data repository](https://github.com/mwaskom/seaborn-data/blob/master/iris.csv) on GitHub.
+A copy of the dataset is stored in the `data` folder (`data/iris.csv`). The original source is the [seaborn-data repository](https://github.com/mwaskom/seaborn-data/blob/master/iris.csv) on GitHub. If the local copy is missing, the notebook downloads it from this source and saves it to the `data` folder.
 
 - Fisher, R. A. (1936). The use of multiple measurements in taxonomic problems. *Annals of Eugenics*, 7(2), 179–188.
 - [UCI Machine Learning Repository: Iris](https://archive.ics.uci.edu/dataset/53/iris)
