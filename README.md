@@ -83,3 +83,17 @@ The work includes:
 - creating separate scatter plots with trend lines for each species
 - summarising and comparing the correlation coefficients in a table
 - interpreting the strength and direction of the correlations and explaining how the relationship differs between the complete dataset and the individual species
+
+---
+
+## Problem 3: Comparing Species Using t-Tests
+
+Problem 3 uses independent-samples t-tests to compare mean petal length and petal width between the three Iris species: Setosa, Versicolor and Virginica.
+
+The work includes:
+- stating the null and alternative hypotheses for each species comparison
+- performing independent-samples t-tests for Setosa vs Versicolor, Setosa vs Virginica, and Versicolor vs Virginica
+- calculating the t-statistic and p-value for both petal length and petal width using SciPy
+- using a significance level of 0.05 to decide whether to reject the null hypothesis for each test
+- creating a table summarising the results of all six t-tests
+- interpreting the results and explaining the differences in petal measurements between the three species
