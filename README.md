@@ -140,7 +140,7 @@ The work includes:
 
 ## 📚 References
 
-References are provided throughout `problems.ipynb` rather than in a single list. Each **📚 References** cell lists the sources used for the code and explanations in the section directly above it, including documentation, tutorials and statistical guidance.
+References are provided throughout `problems.ipynb` rather than in a single list. Each **📚 References** cell lists the sources used for the code and explanations in the section directly above it (or directly underneath to avoid duplication), including documentation, tutorials and statistical guidance.
 
 ---
 
