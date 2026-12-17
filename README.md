@@ -6,7 +6,7 @@ The assessment is completed in a Jupyter Notebook and uses the Iris dataset to e
 
 Everything needed to run the notebook is included in this repository.
 
-## Assessment Overview
+## 📃 Assessment Overview
 
 The assessment consists of four problems:
 1. Problem 1: Exploring Petal Length
@@ -16,7 +16,7 @@ The assessment consists of four problems:
 
 Each problem is completed in `problems.ipynb` and includes Python code, statistical analysis, visualisations, explanations and references.
 
-## Dataset
+## 📊 Dataset
 
 The assessment uses the Iris dataset, first published by Ronald Fisher in 1936. It contains 150 flowers from three species (Setosa, Versicolor and Virginica), with 50 flowers per species. Each flower has four measurements in centimetres: sepal length, sepal width, petal length and petal width.
 
@@ -26,7 +26,7 @@ A copy of the dataset is stored in the `data` folder (`data/iris.csv`). The orig
 - [UCI Machine Learning Repository: Iris](https://archive.ics.uci.edu/dataset/53/iris)
 
 
-## Technologies and Libraries
+## 📖 Technologies and Libraries
 
 The assessment uses:
 - [Python](https://www.python.org/)
@@ -38,7 +38,7 @@ The assessment uses:
 
 References to documentation and examples used during the assessment are included throughout the notebook.
 
-## Repository Structure
+## 🏗️ Repository Structure
 
 - `problems.ipynb` - Main Jupyter Notebook containing the assessment problems, explanations, analysis and results.
 - `data/` - Local copy of the Iris dataset (`iris.csv`) used by the notebook.
@@ -47,7 +47,7 @@ References to documentation and examples used during the assessment are included
 - `requirements.txt` - Python packages required to run the notebook.
 - `.gitignore` - Specifies files and folders that should not be tracked by Git.
 
-## Running the Notebook
+## ⚙️ Running the Notebook
 
 1. Install the required packages:
 
@@ -59,7 +59,7 @@ References to documentation and examples used during the assessment are included
 
 ---
 
-## Problem 1: Exploring Petal Length
+## 💡 Problem 1: Exploring Petal Length
 
 Problem 1 explores the distribution of petal length for all 150 flowers in the Iris dataset and then looks at each of the three species separately: Setosa, Versicolor and Virginica.
 
@@ -74,7 +74,7 @@ The work includes:
 
 ---
 
-## Problem 2: Correlation Between Petal Length and Petal Width
+## 💡 Problem 2: Correlation Between Petal Length and Petal Width
 
 Problem 2 investigates the relationship between petal length and petal width for all 150 flowers in the Iris dataset and then examines each species separately: Setosa, Versicolor and Virginica.
 
@@ -88,7 +88,7 @@ The work includes:
 
 ---
 
-## Problem 3: Comparing Species Using t-Tests
+## 💡 Problem 3: Comparing Species Using t-Tests
 
 Problem 3 uses independent-samples t-tests to compare mean petal length and petal width between the three Iris species: Setosa, Versicolor and Virginica.
 
@@ -99,3 +99,21 @@ The work includes:
 - using a significance level of 0.05 to decide whether to reject the null hypothesis for each test
 - creating a table summarising the results of all six t-tests
 - interpreting the results and explaining the differences in petal measurements between the three species
+
+---
+
+##  💡Problem 4: Comparing the Species Using ANOVA
+
+Problem 4 uses one-way Analysis of Variance (ANOVA) to compare the mean petal length and petal width of the three Iris species: Setosa, Versicolor and Virginica. It also examines how ANOVA differs from the t-tests performed in Problem 3.
+
+The work includes:
+- stating the null and alternative hypotheses for both ANOVA tests
+- performing one-way ANOVA for petal length and petal width using SciPy's `f_oneway()` function
+- reporting and explaining the F-statistics and p-values
+- using a significance level of 0.05 to decide whether to reject the null hypothesis
+- creating box plots to compare petal length and petal width across the three species
+- interpreting the ANOVA results and explaining what they can and cannot tell us about the differences between species
+- explaining Type I errors and why performing multiple t-tests increases the overall risk of false positives
+- explaining how ANOVA addresses the multiple-comparisons problem
+- comparing the conclusions from the t-tests and ANOVA, including the Bonferroni correction
+- explaining why ANOVA is generally preferable when comparing more than two groups, and how post-hoc tests can identify specific differences
