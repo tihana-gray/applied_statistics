@@ -68,14 +68,21 @@ References to documentation and examples used during the assessment are included
 
 ## ⚙️ Running the Notebook
 
-1. Install the required packages:
+1. Clone the repository and move into its folder:
+
+   ```bash
+   git clone https://github.com/tihana-gray/applied_statistics.git
+   cd applied_statistics
+   ```
+
+2. Install the required packages:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-2. Open `problems.ipynb` in Jupyter Lab (`jupyter lab`) or VS Code.
-3. Run all cells from top to bottom.
+3. Open `problems.ipynb` in Jupyter Notebook (`jupyter notebook problems.ipynb`), Jupyter Lab (`jupyter lab`) or VS Code.
+4. Run all cells from top to bottom.
 
 ---
 
