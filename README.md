@@ -9,6 +9,7 @@ Everything needed to run the notebook is included in this repository.
 ## 📃 Assessment Overview
 
 The assessment consists of four problems:
+
 1. Problem 1: Exploring Petal Length
 2. Problem 2: Correlation Between Petal Length and Petal Width
 3. Problem 3: Comparing Species Using t-Tests
@@ -25,10 +26,10 @@ A copy of the dataset is stored in the `data` folder (`data/iris.csv`). The orig
 - Fisher, R. A. (1936). The use of multiple measurements in taxonomic problems. *Annals of Eugenics*, 7(2), 179–188.
 - [UCI Machine Learning Repository: Iris](https://archive.ics.uci.edu/dataset/53/iris)
 
-
 ## 📖 Technologies and Libraries
 
 The assessment uses:
+
 - [Python](https://www.python.org/)
 - [Jupyter Notebook](https://jupyter.org/)
 - [pandas](https://pandas.pydata.org/docs/index.html)
@@ -72,6 +73,7 @@ References to documentation and examples used during the assessment are included
    ```bash
    pip install -r requirements.txt
    ```
+
 2. Open `problems.ipynb` in Jupyter Lab (`jupyter lab`) or VS Code.
 3. Run all cells from top to bottom.
 
@@ -82,6 +84,7 @@ References to documentation and examples used during the assessment are included
 Problem 1 explores the distribution of petal length for all 150 flowers in the Iris dataset and then looks at each of the three species separately: Setosa, Versicolor and Virginica.
 
 The work includes:
+
 - examining the number of observations for each Iris species
 - calculating the mean and standard deviation of petal length
 - creating histograms to examine the distribution of petal lengths
@@ -97,6 +100,7 @@ The work includes:
 Problem 2 investigates the relationship between petal length and petal width for all 150 flowers in the Iris dataset and then examines each species separately: Setosa, Versicolor and Virginica.
 
 The work includes:
+
 - calculating the Pearson correlation coefficient for petal length and petal width across the complete dataset
 - creating a scatter plot with a trend line to visualise the relationship between the two measurements
 - calculating the Pearson correlation coefficient separately for Setosa, Versicolor and Virginica
@@ -111,20 +115,23 @@ The work includes:
 Problem 3 uses independent-samples t-tests to compare mean petal length and petal width between the three Iris species: Setosa, Versicolor and Virginica.
 
 The work includes:
+
 - stating the null and alternative hypotheses for each species comparison
 - performing independent-samples t-tests for Setosa vs Versicolor, Setosa vs Virginica, and Versicolor vs Virginica
 - calculating the t-statistic and p-value for both petal length and petal width using SciPy
 - using a significance level of 0.05 to decide whether to reject the null hypothesis for each test
 - creating a table summarising the results of all six t-tests
+- creating bar charts of the mean petal length and petal width for each species, with standard deviation error bars
 - interpreting the results and explaining the differences in petal measurements between the three species
 
 ---
 
-##  💡Problem 4: Comparing the Species Using ANOVA
+## 💡 Problem 4: Comparing the Species Using ANOVA
 
 Problem 4 uses one-way Analysis of Variance (ANOVA) to compare the mean petal length and petal width of the three Iris species: Setosa, Versicolor and Virginica. It also examines how ANOVA differs from the t-tests performed in Problem 3.
 
 The work includes:
+
 - stating the null and alternative hypotheses for both ANOVA tests
 - performing one-way ANOVA for petal length and petal width using SciPy's `f_oneway()` function
 - reporting and explaining the F-statistics and p-values
