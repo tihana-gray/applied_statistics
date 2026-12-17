@@ -36,6 +36,24 @@ The assessment uses:
 - [SciPy](https://scipy.org/)
 - [Matplotlib](https://matplotlib.org/)
 
+### Versions
+
+The notebook was run and tested with the following versions (Anaconda distribution on Windows):
+
+| Package | Version |
+| --- | --- |
+| Python | 3.12.7 |
+| numpy | 1.26.4 |
+| pandas | 2.2.2 |
+| scipy | 1.13.1 |
+| matplotlib | 3.9.2 |
+| ipython | 8.27.0 |
+| ipykernel | 6.28.0 |
+| jupyterlab | 4.2.5 |
+| notebook | 7.2.2 |
+
+Matplotlib 3.9 or later is needed, as the box plots use the `tick_labels` argument introduced in that version.
+
 References to documentation and examples used during the assessment are included throughout the notebook.
 
 ## 🏗️ Repository Structure
@@ -117,3 +135,19 @@ The work includes:
 - explaining how ANOVA addresses the multiple-comparisons problem
 - comparing the conclusions from the t-tests and ANOVA, including the Bonferroni correction
 - explaining why ANOVA is generally preferable when comparing more than two groups, and how post-hoc tests can identify specific differences
+
+---
+
+## 📚 References
+
+References are provided throughout `problems.ipynb` rather than in a single list. Each **📚 References** cell lists the sources used for the code and explanations in the section directly above it, including documentation, tutorials and statistical guidance.
+
+---
+
+## 🧭 Approach
+
+The course provided a wider set of allowed packages, including seaborn, statsmodels and scikit-learn. Any of these could have been used for parts of this assessment. For example, seaborn offers alternative plotting functions and statsmodels provides additional statistical tools, so another analyst might reasonably prefer them.
+
+I chose to use pandas, NumPy, SciPy and Matplotlib because these are the libraries I am most comfortable with, and they covered everything the problems required, including the `scipy.stats` functions specified in the brief. Using a smaller set of familiar libraries also allowed me to understand and explain each step of the analysis.
+
+The `requirements.txt` file therefore lists only the packages the notebook actually uses.
