@@ -165,3 +165,9 @@ The course provided a wider set of allowed packages, including seaborn, statsmod
 I chose to use pandas, NumPy, SciPy and Matplotlib because these are the libraries I am most comfortable with, and they covered everything the problems required, including the `scipy.stats` functions specified in the brief. Using a smaller set of familiar libraries also allowed me to understand and explain each step of the analysis.
 
 The `requirements.txt` file therefore lists only the packages the notebook actually uses.
+
+---
+
+## 🤖 Use of AI
+
+This work is my own. In line with the module's guidance and `AGENTS.md`, I used Claude (Anthropic) in VS Code as a learning and programming aid: to clarify concepts, help with debugging, and review my work against the assessment brief. All code and explanations were reviewed, tested and finalised by me.
